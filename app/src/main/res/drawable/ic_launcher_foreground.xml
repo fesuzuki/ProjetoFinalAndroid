@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ADAPTIVE ICON FOREGROUND — mesmo design do ícone da splash
+    Safe zone de adaptive icon: 66.7% → raio ≤ 8 unidades do centro (12,12)
+    Conteúdo mais central para tolerar recortes de launcher: scaleX/Y=0.85
+    Corner (6,8) scaled → (6.9,8.8) → dist=sqrt(26+10.2)=6.02 ✓
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <group
+        android:pivotX="12"
+        android:pivotY="12"
+        android:scaleX="0.85"
+        android:scaleY="0.85">
+
+        <!-- Corpo do cartão -->
+        <path
+            android:fillColor="@color/launcher_mark"
+            android:pathData="M7.3,8 L16.7,8 Q18,8 18,9.3 L18,14.7 Q18,16 16.7,16 L7.3,16 Q6,16 6,14.7 L6,9.3 Q6,8 7.3,8 Z" />
+
+        <!-- Tarja magnética -->
+        <path
+            android:fillColor="@color/launcher_detail"
+            android:pathData="M6,10.2 L18,10.2 L18,11.5 L6,11.5 Z" />
+
+        <!-- Chip EMV -->
+        <path
+            android:fillColor="@color/launcher_detail"
+            android:pathData="M7.9,8.4 L9.6,8.4 Q10,8.4 10,8.8 L10,9.7 Q10,10.1 9.6,10.1 L7.9,10.1 Q7.5,10.1 7.5,9.7 L7.5,8.8 Q7.5,8.4 7.9,8.4 Z" />
+
+        <!-- Número — grupo 1 -->
+        <path android:fillColor="@color/launcher_detail" android:pathData="M7.5,12.2 L7.9,12.2 L7.9,12.7 L7.5,12.7 Z" />
+        <path android:fillColor="@color/launcher_detail" android:pathData="M8.1,12.2 L8.5,12.2 L8.5,12.7 L8.1,12.7 Z" />
+        <path android:fillColor="@color/launcher_detail" android:pathData="M8.7,12.2 L9.1,12.2 L9.1,12.7 L8.7,12.7 Z" />
+        <path android:fillColor="@color/launcher_detail" android:pathData="M9.3,12.2 L9.7,12.2 L9.7,12.7 L9.3,12.7 Z" />
+        <!-- Número — grupo 2 -->
+        <path android:fillColor="@color/launcher_detail" android:pathData="M10.5,12.2 L10.9,12.2 L10.9,12.7 L10.5,12.7 Z" />
+        <path android:fillColor="@color/launcher_detail" android:pathData="M11.1,12.2 L11.5,12.2 L11.5,12.7 L11.1,12.7 Z" />
+        <path android:fillColor="@color/launcher_detail" android:pathData="M11.7,12.2 L12.1,12.2 L12.1,12.7 L11.7,12.7 Z" />
+        <path android:fillColor="@color/launcher_detail" android:pathData="M12.3,12.2 L12.7,12.2 L12.7,12.7 L12.3,12.7 Z" />
+        <!-- Número — grupo 3 -->
+        <path android:fillColor="@color/launcher_detail" android:pathData="M13.5,12.2 L13.9,12.2 L13.9,12.7 L13.5,12.7 Z" />
+        <path android:fillColor="@color/launcher_detail" android:pathData="M14.1,12.2 L14.5,12.2 L14.5,12.7 L14.1,12.7 Z" />
+        <path android:fillColor="@color/launcher_detail" android:pathData="M14.7,12.2 L15.1,12.2 L15.1,12.7 L14.7,12.7 Z" />
+        <path android:fillColor="@color/launcher_detail" android:pathData="M15.3,12.2 L15.7,12.2 L15.7,12.7 L15.3,12.7 Z" />
+
+        <!-- Nome do titular -->
+        <path android:fillColor="@color/launcher_detail" android:pathData="M7.5,14.2 L12.5,14.2 L12.5,14.7 L7.5,14.7 Z" />
+        <!-- Validade -->
+        <path android:fillColor="@color/launcher_detail" android:pathData="M13.5,14.2 L16.5,14.2 L16.5,14.7 L13.5,14.7 Z" />
+
+    </group>
+</vector>
+

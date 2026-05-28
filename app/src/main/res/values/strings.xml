@@ -1,0 +1,117 @@
+<resources>
+    <string name="app_name">G3 Bank</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_tagline">Seus cartões, no controle</string>
+    <string name="splash_copyright">G3 Bank © 2026</string>
+
+    <!-- Login Screen -->
+    <string name="login_bem_vindo">Bem-vindo de volta</string>
+    <string name="login_subtitulo">Entre na sua conta para continuar</string>
+    <string name="login_campo_usuario">Usuário</string>
+    <string name="login_campo_senha">Senha</string>
+    <string name="login_btn_entrar">Entrar</string>
+    <string name="login_esqueceu_senha">Esqueceu a senha?</string>
+    <string name="login_nao_tem_conta">Não tem conta?</string>
+    <string name="login_btn_cadastrar">Cadastrar-se</string>
+    <string name="login_erro_usuario">Informe o usuário</string>
+    <string name="login_erro_senha">Informe a senha</string>
+
+    <!-- CadastroUsuario Screen -->
+    <string name="cadastro_usuario_titulo">Cadastro de Usuário</string>
+    <string name="cadastro_usuario_subtitulo">Crie sua conta e preencha seus dados para começar</string>
+    <string name="cadastro_usuario_header_titulo">Vamos criar sua conta</string>
+    <string name="cadastro_usuario_header_subtitulo">Use um e-mail válido para seguir com o cadastro.</string>
+    <string name="cadastro_usuario_aba_dados_pessoais">Dados pessoais</string>
+    <string name="cadastro_usuario_aba_endereco">Endereço</string>
+    <string name="cadastro_usuario_aba_seguranca">Segurança</string>
+    <string name="cadastro_usuario_secao_dados_pessoais">Dados pessoais</string>
+    <string name="cadastro_usuario_secao_endereco">Endereço</string>
+    <string name="cadastro_usuario_secao_seguranca">Segurança</string>
+    <string name="cadastro_usuario_nome">Nome completo</string>
+    <string name="cadastro_usuario_cpf">CPF</string>
+    <string name="cadastro_usuario_cpf_hint">000.000.000-00</string>
+    <string name="cadastro_usuario_cep">CEP</string>
+    <string name="cadastro_usuario_cep_hint">00000-000</string>
+    <string name="cadastro_usuario_endereco">Endereço</string>
+    <string name="cadastro_usuario_numero">Número</string>
+    <string name="cadastro_usuario_bairro">Bairro</string>
+    <string name="cadastro_usuario_cidade">Cidade</string>
+    <string name="cadastro_usuario_estado">Estado (UF)</string>
+    <string name="cadastro_usuario_estado_hint">Ex: SP</string>
+    <string name="cadastro_usuario_email">E-mail</string>
+    <string name="cadastro_usuario_senha">Senha</string>
+    <string name="cadastro_usuario_senha_hint">Mínimo 6 caracteres</string>
+    <string name="cadastro_usuario_confirmar_senha">Confirmar senha</string>
+    <string name="cadastro_usuario_btn_cadastrar">Cadastrar</string>
+    <string name="cadastro_usuario_btn_salvar">Salvar alterações</string>
+    <string name="cadastro_usuario_btn_anterior">Anterior</string>
+    <string name="cadastro_usuario_btn_proximo">Próximo</string>
+    <string name="cadastro_usuario_progresso">Etapa %1$d de %2$d</string>
+    <string name="cadastro_usuario_microtexto_proxima_acao">Próxima ação: preencher %1$s.</string>
+    <string name="cadastro_usuario_microtexto_acao_final">Último passo: revise os dados e toque em Cadastrar.</string>
+    <string name="cadastro_usuario_secao_dados_pessoais_subtitulo">Informe seus dados de identificação pessoal</string>
+    <string name="cadastro_usuario_secao_seguranca_subtitulo">Crie uma senha forte com pelo menos 6 caracteres</string>
+    <string name="cadastro_usuario_feedback_campos_obrigatorios">Preencha todos os campos obrigatórios desta etapa para continuar.</string>
+    <string name="cadastro_usuario_buscando_cep">Buscando CEP</string>
+    <string name="cadastro_usuario_cep_dica">Digite o CEP para preencher endereço automaticamente</string>
+    <string name="cadastro_usuario_cd_mostrar_senha">Mostrar senha</string>
+    <string name="cadastro_usuario_cd_ocultar_senha">Ocultar senha</string>
+    <string name="cadastro_usuario_cd_buscando_cep">Buscando CEP</string>
+
+    <!-- ConfirmacaoDialog — rótulos padrão dos botões -->
+    <string name="dialog_btn_confirmar">Confirmar</string>
+    <string name="dialog_btn_cancelar">Cancelar</string>
+
+    <!-- AppTopAppBar — acessibilidade -->
+    <string name="topbar_voltar">Voltar</string>
+
+    <!-- Detalhe Screen -->
+    <string name="detalhe_titulo">Detalhes do Cartão</string>
+
+    <!-- Ações comuns — contentDescription de ícones -->
+    <string name="cd_editar">Editar</string>
+    <string name="cd_excluir">Excluir</string>
+
+    <!-- Lista Screen — TopAppBar -->
+    <string name="lista_menu_mais_opcoes">Mais opções</string>
+    <string name="lista_menu_meu_perfil">Meu perfil</string>
+    <string name="lista_titulo">Meus Cartões</string>
+    <string name="lista_subtitulo">Gerencie seus cartões</string>
+    <string name="lista_saudacao">Olá, %s 👋</string>
+
+    <!-- Lista Screen — FAB -->
+    <string name="lista_fab_novo_cartao">Novo cartão</string>
+
+    <!-- Lista Screen — BottomSheet de ações -->
+    <string name="lista_acao_editar">Editar cartão</string>
+    <string name="lista_menu_cartao">Menu do cartão</string>
+
+    <!-- Lista Screen — estado vazio -->
+    <string name="lista_vazia_titulo">Você ainda não tem cartões</string>
+    <string name="lista_vazia_subtitulo">Adicione seu primeiro cartão para começar</string>
+
+    <!-- Lista Screen — diálogos -->
+    <string name="lista_dialog_deslogar_titulo">Sair da conta</string>
+    <string name="lista_dialog_deslogar_mensagem">Deseja encerrar sua sessão?</string>
+    <string name="lista_dialog_deslogar_confirmar">Sair</string>
+    <string name="lista_dialog_excluir_titulo">Excluir cartão</string>
+    <string name="lista_dialog_excluir_mensagem">Deseja remover o cartão de %s?</string>
+    <string name="lista_dialog_excluir_confirmar">Excluir</string>
+
+    <!-- RecuperarSenha Screen -->
+    <string name="recuperar_senha_titulo">Recuperar Senha</string>
+    <string name="recuperar_senha_subtitulo">Informe o e-mail cadastrado e enviaremos um link para redefinir sua senha.</string>
+    <string name="recuperar_senha_campo_email">E-mail cadastrado</string>
+    <string name="recuperar_senha_btn_enviar">Enviar e-mail de recuperação</string>
+
+    <!-- Google Sign-In -->
+    <string name="google_sign_in_continuar">Continuar com Google</string>
+
+
+    <!-- CadastroUsuario — fluxo Google (isFluxoExterno) -->
+    <string name="cadastro_usuario_externo_titulo">Complete seu perfil</string>
+    <string name="cadastro_usuario_externo_subtitulo">Você está quase lá! Adicione seus dados para finalizar o cadastro.</string>
+    <string name="cadastro_usuario_email_google">E-mail vinculado à sua conta Google</string>
+    <string name="cadastro_usuario_nome_google">Nome sincronizado com sua conta Google — você pode editar</string>
+</resources>
